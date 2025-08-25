@@ -1,0 +1,67 @@
+#!/bin/bash
+
+echo "🚀 Setting up FREE Advanced AI Services for Storyloom"
+echo "=================================================="
+
+# Create .env file if it doesn't exist
+if [ ! -f "server/.env" ]; then
+    echo "📝 Creating .env file..."
+    touch server/.env
+fi
+
+echo ""
+echo "🎯 Available FREE AI Services:"
+echo "1. 🤖 Hugging Face (Most Advanced - Completely FREE)"
+echo "2. ☁️ Cloudinary (Google-Powered - FREE tier)"
+echo "3. 🆓 DeepAI (5,000 calls/month FREE)"
+echo "4. 🏷️ Imagga (1,000 calls/month FREE)"
+echo ""
+
+echo "📋 Setup Instructions:"
+echo "====================="
+echo ""
+echo "🤖 1. HUGGING FACE (RECOMMENDED):"
+echo "   - Go to: https://huggingface.co/"
+echo "   - Sign up for FREE account"
+echo "   - Go to Settings → Access Tokens"
+echo "   - Create new token and copy it"
+echo "   - Add to .env: HUGGING_FACE_API_KEY=your_token"
+echo ""
+echo "☁️ 2. CLOUDINARY:"
+echo "   - Go to: https://cloudinary.com/"
+echo "   - Sign up for FREE account"
+echo "   - Get API Key and Secret from Dashboard"
+echo "   - Add to .env: CLOUDINARY_API_KEY=your_key"
+echo "   - Add to .env: CLOUDINARY_API_SECRET=your_secret"
+echo ""
+echo "🆓 3. DEEPAI:"
+echo "   - Go to: https://deepai.org/"
+echo "   - Sign up for FREE account"
+echo "   - Get API key from dashboard"
+echo "   - Add to .env: DEEPAI_API_KEY=your_key"
+echo ""
+echo "🏷️ 4. IMAGGA:"
+echo "   - Go to: https://imagga.com/"
+echo "   - Sign up for FREE account"
+echo "   - Get API Key and Secret"
+echo "   - Add to .env: IMAGGA_API_KEY=your_key"
+echo "   - Add to .env: IMAGGA_API_SECRET=your_secret"
+echo ""
+
+echo "💡 Pro Tips:"
+echo "============"
+echo "• Start with Hugging Face (most advanced)"
+echo "• Add multiple services for better results"
+echo "• No credit card required for any service"
+echo "• System will automatically try services in order"
+echo "• Fallback ensures it always works"
+echo ""
+
+echo "🔧 After adding API keys:"
+echo "1. Restart server: npm run dev"
+echo "2. Upload images to test"
+echo "3. Check console for AI analysis logs"
+echo ""
+
+echo "🎉 Your system is ready for FREE advanced AI!"
+echo "Upload images and see the magic happen! ✨" 
