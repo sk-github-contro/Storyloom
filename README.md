@@ -1,30 +1,58 @@
-# MemoryAI - AI-Powered Video Storytelling Platform
+# 📝 Storyloom - AI-Powered Video Storytelling Platform
 
-MemoryAI is a modern React TypeScript application that transforms your video and image memories into compelling stories using AI technology. Built with a beautiful purple/blue gradient design and comprehensive features for media management and story creation.
+**Storyloom** (also branded as MemoryAI) is a cutting-edge AI-powered video storytelling platform that transforms your video and image memories into compelling narratives. This full-stack application combines modern React frontend technology with a robust Node.js backend to deliver an intuitive, beautiful, and intelligent media processing experience.
 
-## 🚀 Features
+## ✨ Key Features
 
-### Core Features
-- **Drag & Drop Upload**: Seamless file upload with progress tracking
-- **AI Transcription**: Automatic speech recognition using Whisper/AssemblyAI
-- **AI Vision Tagging**: Intelligent content tagging with Google Vision API
-- **Smart Search**: Advanced search through transcripts and tags
-- **AI Story Generation**: Create compelling narratives from user prompts
-- **Video Clip Selection**: Precise clip selection and story assembly
-- **Modern UI**: Responsive design with Tailwind CSS and glass morphism effects
+### 🤖 AI-Powered Processing
+- **Smart Transcription**: Automatic speech-to-text using OpenAI Whisper and AssemblyAI
+- **Intelligent Image Analysis**: Advanced content tagging with multiple AI services (Google Vision, Hugging Face, BLIP)
+- **Story Generation**: AI-driven narrative creation from user prompts and media content
+- **Intelligent Media Matching**: Advanced algorithms to match media content with story themes
 
-### Technical Stack
-- **Frontend**: React 18 with TypeScript
-- **Styling**: Tailwind CSS with custom gradient themes
-- **Icons**: Lucide React for modern iconography
-- **State Management**: Context API for global state
-- **Backend**: Express.js with file upload handling
-- **API Integrations**: Ready for Whisper, AssemblyAI, and Google Vision APIs
+### 🎨 Modern User Experience
+- **Glass Morphism Design**: Beautiful translucent interface with backdrop blur effects
+- **Purple/Blue Gradient Theme**: Eye-catching color scheme with smooth transitions
+- **Drag & Drop Upload**: Intuitive file upload with real-time progress tracking
+- **Responsive Design**: Mobile-first approach with Tailwind CSS
+- **Interactive Components**: Smooth animations powered by Framer Motion
+
+### 🔍 Smart Search & Discovery
+- **Advanced Search**: Filter by media type, tags, and transcribed content
+- **Tag-Based Organization**: Intelligent content categorization
+- **Story Matching Analysis**: Find the best media clips for your narratives
+
+## 🏗️ Technical Architecture
+
+### Frontend Stack
+- **React 18** with TypeScript for type-safe development
+- **Tailwind CSS** for modern, responsive styling
+- **Lucide React** for beautiful iconography
+- **React Dropzone** for file upload functionality
+- **Axios** for API communication
+- **Context API** for state management
+
+### Backend Stack
+- **Express.js** server with comprehensive middleware
+- **Multer** for file upload handling
+- **MongoDB** with Mongoose for data persistence
+- **Multiple AI Service Integrations**:
+  - OpenAI Whisper for transcription
+  - AssemblyAI for alternative transcription
+  - Hugging Face for free image analysis
+  - Google Vision API for advanced image processing
+  - BLIP for natural language image descriptions
+
+### AI Services & Features
+- **Story Matcher**: Intelligent algorithm for matching prompts to media content
+- **Natural Language Processing**: Advanced text analysis for story generation
+- **Fallback Systems**: Graceful degradation when AI services are unavailable
+- **Free AI Alternatives**: Support for cost-effective AI processing options
 
 ## 📁 Project Structure
 
 ```
-MemoryAI/
+Storyloom/
 ├── src/
 │   ├── components/          # React components
 │   │   ├── Navigation.tsx
@@ -50,78 +78,56 @@ MemoryAI/
 └── tsconfig.json          # TypeScript configuration
 ```
 
-## 🛠️ Installation & Setup
+## 🚀 Setup & Installation
 
-### Prerequisites
-- Node.js (v16 or higher)
-- npm or yarn
+### Quick Setup
+```bash
+# Clone the repository
+git clone <your-repository-url>
+cd Storyloom
 
-### Frontend Setup
-1. Install dependencies:
+# Install all dependencies
+npm run setup
+
+# Start development servers
+npm run dev:full
+```
+
+### Manual Setup
+1. **Install dependencies**:
 ```bash
 npm install
+cd server && npm install && cd ..
 ```
 
-2. Start the development server:
-```bash
-npm start
-```
-
-The frontend will run on `http://localhost:3000`
-
-### Backend Setup
-1. Navigate to the server directory:
+2. **Environment Configuration**:
 ```bash
 cd server
-```
-
-2. Install server dependencies:
-```bash
-npm install
-```
-
-3. Create environment file:
-```bash
 cp env.example .env
+# Configure AI service API keys (optional - works with fallbacks)
 ```
 
-4. Start the server:
+3. **Start development servers**:
 ```bash
-npm run dev
+# Frontend (http://localhost:3000)
+npm start
+
+# Backend (http://localhost:8080)
+cd server && npm run dev
 ```
 
-The backend will run on `http://localhost:5000`
+### Environment Configuration
+- Copy `server/env.example` to `server/.env`
+- Configure AI service API keys (optional - works with fallbacks)
+- Supports both free and premium AI service tiers
 
-## 🎨 Design Features
+## 🎯 Use Cases
 
-### Modern UI Elements
-- **Glass Morphism**: Translucent cards with backdrop blur
-- **Gradient Themes**: Purple/blue gradient color scheme
-- **Smooth Animations**: Framer Motion for fluid transitions
-- **Responsive Design**: Mobile-first approach
-- **Dark Theme**: Eye-friendly dark interface
-
-### Interactive Components
-- **Drag & Drop**: Intuitive file upload interface
-- **Progress Tracking**: Real-time upload and processing status
-- **Smart Search**: Filter by type, tags, and content
-- **Story Builder**: Visual clip selection and arrangement
-
-## 🔧 API Integrations
-
-### Ready for Production
-The application is structured to easily integrate with:
-
-- **OpenAI Whisper**: For speech-to-text transcription
-- **AssemblyAI**: Alternative transcription service
-- **Google Vision API**: For image content analysis and tagging
-- **Cloud Storage**: For scalable file storage
-
-### Current Implementation
-- Simulated AI processing for demonstration
-- Real file upload and storage
-- RESTful API endpoints
-- Error handling and validation
+- **Personal Memory Curation**: Transform family videos into story narratives
+- **Content Creation**: Generate compelling stories from raw footage
+- **Educational Projects**: Create engaging presentations from media collections
+- **Business Storytelling**: Develop corporate narratives from company content
+- **Social Media**: Generate stories optimized for different platforms
 
 ## 📱 Usage
 
@@ -158,14 +164,21 @@ Deploy the `build` folder to your hosting service.
 3. Use PM2 or similar for process management
 4. Configure reverse proxy (nginx)
 
-## 🔮 Future Enhancements
+## 🔮 Future Roadmap
 
-- **Real AI Integration**: Connect to actual AI services
-- **Video Editing**: In-browser video editing capabilities
-- **Collaboration**: Multi-user story creation
-- **Export Options**: Multiple output formats
-- **Analytics**: Usage tracking and insights
-- **Mobile App**: React Native companion app
+- **Real-time Collaboration**: Multi-user story creation
+- **Advanced Video Editing**: In-browser clip editing and assembly
+- **Export Options**: Multiple output formats (MP4, social media optimized)
+- **Mobile Application**: React Native companion app
+- **Enterprise Features**: Team collaboration and brand management
+
+## 🛠️ Development Features
+
+- **TypeScript Support**: Full type safety across the stack
+- **Error Handling**: Comprehensive error management and user feedback
+- **Logging**: Detailed server-side logging for debugging
+- **Security**: Helmet.js for security headers and CORS configuration
+- **File Management**: Organized upload system with automatic cleanup
 
 ## 📄 License
 
@@ -184,4 +197,4 @@ For questions or support, please open an issue on GitHub.
 
 ---
 
-**MemoryAI** - Transform your memories into compelling stories with AI-powered video storytelling. 
+**Storyloom** represents the future of digital storytelling, where artificial intelligence meets human creativity to transform raw memories into meaningful narratives. Whether you're a content creator, educator, or someone who wants to preserve memories in a compelling way, Storyloom provides the tools to bring your stories to life. 
